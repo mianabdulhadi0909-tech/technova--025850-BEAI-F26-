@@ -1,7 +1,8 @@
 ﻿# Module 1: Hardware and OS Plan
 
 ## 1. Lab PC Specifications
-(Yahan apna Manufacturer/Product, CPU, RAM, aur Storage likh dena jo upar command aur Task Manager se dekha hai)
+- **Motherboard:** MECHREVO R14P Series-7430U
+- **CPU / RAM / Storage:** (Task Manager se dekh kar yahan likh do)
 
 ## 2. Staff Workstation (Budget: up to PKR 120,000)
 | Component | Your Choice | Reason | Approximate Price (PKR) |
